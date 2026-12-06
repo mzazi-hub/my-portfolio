@@ -130,6 +130,23 @@ function App() {
             </article>
 
             <article className="project-card">
+              <span>03 / PYTHON DEVELOPMENT</span>
+              <h3>Python Expense Tracker</h3>
+              <p>
+                A Python application for recording expenses,
+                tracking spending, searching transactions and
+                generating professional Excel reports with charts.
+              </p>
+              <a
+                href="https://github.com/mzazi-hub/python-expense-tracker"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View on GitHub ↗
+              </a>
+            </article>
+            
+            <article className="project-card">
               <span>02 / DATA & EXCEL</span>
               <h3>Sales Management System</h3>
               <p>
