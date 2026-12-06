@@ -40,6 +40,15 @@ function App() {
               <a href="#contact" className="secondary-button">
                 Contact me
               </a>
+              <a
+               href="/Eric_Mageto_CV.pdf"
+               download="Eric_Mageto_CV.pdf"
+               className="btn btn-primary"
+              >
+                <span className="download-icon">↓</span>
+                Download My CV
+              </a>
+
             </div>
           </div>
 
