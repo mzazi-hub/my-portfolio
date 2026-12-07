@@ -130,6 +130,35 @@ function App() {
             </article>
 
             <article className="project-card">
+              <span>04 / FULL-STACK DEVELOPMENT</span>
+              <h3>Expense Tracker Web App</h3>
+              <p>
+                A responsive expense management web application
+                built with Python Flask, SQLite, HTML and CSS.
+                Features expense tracking, search, filtering,
+                interactive charts and dashboard analytics.
+              </p>
+
+              <div className="project-links">
+                <a
+                  href="https://expense-tracker-web-dj3w.onrender.com"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Live Demo ↗
+                </a>
+
+                <a
+                  href="https://github.com/mzazi-hub/expense-tracker-web"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View Source ↗
+                </a>
+              </div>
+            </article>
+
+            <article className="project-card">
               <span>03 / PYTHON DEVELOPMENT</span>
               <h3>Python Expense Tracker</h3>
               <p>
