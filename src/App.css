@@ -57,10 +57,19 @@ footer a:hover {
 
 .nav-button,
 .secondary-button {
-  border: 1px solid #444450;
-  padding: 11px 19px;
+  display: inline-block;
+  background: #7c3aed;
+  color: white;
+  padding: 14px 22px;
   border-radius: 7px;
-  font-size: 13px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.secondary-button:hover {
+  background: #6d28d9;
+  transform: translateY(-3px);
 }
 
 .hero {
@@ -101,13 +110,18 @@ footer a:hover {
 
 .primary-button {
   display: inline-block;
-  background: #8b5cf6;
+  background: #7c3aed;
   color: white;
   padding: 14px 22px;
   border-radius: 7px;
   font-size: 14px;
   font-weight: 600;
   transition: 0.2s;
+}
+
+.primary-button:hover {
+  background: #6d28d9;
+  transform: translateY(-3px);
 }
 
 .primary-button:hover {

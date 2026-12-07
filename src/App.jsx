@@ -9,6 +9,7 @@ function App() {
         <div className="nav-links">
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
+          <a href="#tradind">Trading</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </div>
@@ -187,16 +188,100 @@ function App() {
           </div>
         </section>
 
+        <section className="section" id="trading">
+          <p className="eyebrow">04 / TRADING</p>
+          <h2>Understanding the markets.</h2>
+
+          <p className="section-text">
+            Beyond software development, I have a strong
+            interest in financial markets, forex trading
+            and trading technology.
+          </p>
+
+          <div className="projects-grid">
+            <article className="project-card">
+              <span>01 / MARKET ANALYSIS</span>
+              <h3>Forex & Market Analysis</h3>
+              <p>
+                Analysing XAUUSD, EURUSD and XAEUR using
+                market structure, liquidity concepts,
+                order blocks and Smart Money Concepts.
+              </p>
+            </article>
+
+            <article className="project-card">
+              <span>02 / TRADING TECHNOLOGY</span>
+              <h3>Algorithmic Trading</h3>
+              <p>
+                Exploring MetaTrader 5 automation,
+                Expert Advisor development, trade
+                management and strategy testing.
+              </p>
+            </article>
+
+            <article className="project-card">
+              <span>03 / RISK MANAGEMENT</span>
+              <h3>Trading Performance</h3>
+              <p>
+                Focused on risk management, trading
+                discipline, journaling and analysing
+                trading performance.
+              </p>
+            </article>
+          </div>
+        </section>
+
         <section className="contact-section" id="contact">
-          <p className="eyebrow">04 / GET IN TOUCH</p>
+          <p className="eyebrow">05 / GET IN TOUCH</p>
           <h2>Have an idea? Let's connect.</h2>
+
           <p>
             I'm interested in learning, collaborating and
             exploring new opportunities in technology.
           </p>
-          <a className="primary-button" href="mailto:your-email@example.com">
-            Email me ↗
-          </a>
+
+          <p className="contact-email">
+            magetoeric09@gmail.com
+          </p>
+
+          <div className="contact-actions">
+            <a
+              className="contact-icon-button"
+              href="mailto:magetoeric09@gmail.com"
+              aria-label="Email"
+            >
+              <img
+                src="https://www.gstatic.com/images/branding/product/1x/gmail_48dp.png"
+                alt="Gmail"
+              />
+            </a>
+
+            <a
+              className="contact-icon-button"
+              href="https://www.linkedin.com/in/eric-mageto"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg"
+                alt="LinkedIn"
+              />
+            </a>
+
+            <a
+              className="contact-icon-button"
+              href="https://github.com/mzazi-hub"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg"
+                alt="GitHub"
+              />
+            </a>
+          </div>
         </section>
       </main>
 
